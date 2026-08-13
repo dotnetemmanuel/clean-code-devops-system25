@@ -427,3 +427,34 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+##############################################
+## Course additions (Clean Code & DevOps)
+##############################################
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# SQLite side files. todos.db itself is seed data and must stay tracked.
+*.db-shm
+*.db-wal
+
+# Secrets. Never commit these, use user-secrets or GitHub Actions secrets.
+.env
+.env.*
+!.env.example
+secrets.json
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+
+# Windows redirect typo artifact
+nul
